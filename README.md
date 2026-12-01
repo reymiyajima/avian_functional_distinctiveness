@@ -26,10 +26,10 @@
 
 1. Data preparation:
    1. Link to code: R code to standardize taxonomies among trait data
-   2. Link to code: R code to impute missing trait data.
-   3. Link to Gower: R code to create global functional trait space.
-   4. Link to seasonal raster code: R code to create June-August and December-February presence absence matrices at 110x110 km spatial resolution.
-   5. Link to seasonal raster code:
+   2. Link to seasonal raster code: R code to create June-August and December-February presence absence matrices at 110x110 km spatial resolution.
+   3. Link to seasonal raster code:
+   4. Link to code: R code to impute missing trait data.
+   5. Link to Gower: R code to create global functional trait space.
 
 2. Functional distinctiveness analysis:
    1. Link to code: R code to calculate species-level and assemblage-level functional distinctiveness.
