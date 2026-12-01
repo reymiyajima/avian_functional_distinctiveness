@@ -16,9 +16,8 @@
 
 ## Repository Directory
 
-1. [Code]: Contains all code files used for the project
-2. [Data]: Contains publicly available data files use for the project
-3. [Supplemental]: Contains supplementary figures as .png files and tables as .csv files
+1. [code]: Contains all code files used for the project.
+2. [data]: Contains publicly available data files use for the project.
 
 -------------------------------------------------------------------------------
 
@@ -37,13 +36,14 @@
    3. Link to code: R code to group species into migrants, non-tropical residents, and tropical residents.
       
 4. Statistical analysis:
-   1. Link to code: R code to species-level analysis.
-   2. Link to code: R code to species-level analysis.
-   3. Link to code: R code to quality of functional space.
-   4. Link to code: R code to assemblage-level analysis.
-   5. Link to code: R code for supplemental maps.
-   6. Link to code: R code for supplemental PCoA figure.
-
+   1. Link to code: R code to regression and anova analysis.
+   2. Link to code: R code to spatial autoregressive models.
+   3. Link to code: R code to phylogenetic signal calculation and phylogeny plot.
+   4. Link to code: R code to quality of functional space analysis.
+  
+5. Figures:
+   1. Link to code: R code for statical moments maps.
+   
 
 ## Proprietary data
 ### Taxonomy data
@@ -62,11 +62,6 @@
 
 ### Spatial data
 1. Range maps from birdlife international: County-level data on proportion of open land, excluding water and urban land covers.
-
-## Tables
-.csv versions of the tables in the supplementary information. 
-1. [S1_anova.csv](Tables/S1_Table_Richness.csv): 
-2. [S2_trait_correlations.csv](Tables/S2_Table_Diversity.csv): 
 
 ## Data availability statement:
 
