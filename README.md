@@ -16,8 +16,8 @@
 
 ## Repository Directory
 
-1. [code](code): Contains all code files used for the project.
-2. [data](data): Contains publicly available data files use for the project.
+1. [Code](code): Contains all code files used for the project.
+2. [Data](https://doi.org/10.6084/m9.figshare.31839307): Contains publicly available data files use for the project.
 
 -------------------------------------------------------------------------------
 
