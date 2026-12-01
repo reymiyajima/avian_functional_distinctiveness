@@ -17,53 +17,53 @@
 ## Repository Directory
 
 1. [code](code): Contains all code files used for the project.
-2. [data]: Contains publicly available data files use for the project.
+2. [data](data): Contains publicly available data files use for the project.
 
 -------------------------------------------------------------------------------
 
 ## R Code and Workflow
 
 1. Data preparation:
-   1. Link to code: R code to standardize taxonomies among trait data
-   2. Link to seasonal raster code: R code to create June-August and December-February presence absence matrices at 110x110 km spatial resolution.
-   3. Link to seasonal raster code:
-   4. Link to code: R code to impute missing trait data.
-   5. Link to Gower: R code to create global functional trait space.
+   1. Taxonomic harmonization](): R code to standardize taxonomies among trait data
+   2. Seasonal presence absence matrices](): R code to create June-August and December-February presence absence matrices at 110x110 km spatial resolution.
+   3. Raster name standardization]():
+   4. Imputation](): R code to impute missing trait data.
+   5. Corrected Gowers distance](): R code to create global functional trait space.
 
 2. Functional distinctiveness analysis:
-   1. Link to code: R code to calculate species-level and assemblage-level functional distinctiveness.
-   2. Link to code: R code to run null model simulations.
-   3. Link to code: R code to group species into migrants, non-tropical residents, and tropical residents.
+   1. Functional distinctiveness](): R code to calculate species-level and assemblage-level functional distinctiveness.
+   2. Null models](): R code to run null model simulations.
+   3. Species' centroid](): R code to group species into migrants, non-tropical residents, and tropical residents.
       
 4. Statistical analysis:
-   1. Link to code: R code to regression and anova analysis.
-   2. Link to code: R code to spatial autoregressive models.
-   3. Link to code: R code to phylogenetic signal calculation and phylogeny plot.
-   4. Link to code: R code to quality of functional space analysis.
+   1. Regression and ANOVA](): R code to regression and ANOVA analyses.
+   2. spatial autoregressive models](): R code for spatial autoregressive models.
+   3. Phylogeny](): R code to phylogenetic signal calculation and phylogeny plot.
+   4. Trait space](): R code to quality of functional space analysis.
   
 5. Figures:
-   1. Link to code: R code for statical moments maps.
+   1. [Maps](): R code for statical moments maps.
    
 
-## Proprietary data
-### Taxonomy data
-1. : Clements 2023
+## Links to open-source proprietary data.
+### Taxonomic data
+1. [Clements 2023](): This is the year and authority used throughout the study,
 
 ### Functional trait and phylogenetic data
 # Morphology
-1. : Data from AVONET. Includes trait information (location, date, GPS coordinates, party hours [time spent surveying x number of people]) as well as butterflies observed (species name, species code, number observed). 
+1. [AVONET](). This Included morphological information such as: 
 # Diet and foraging, nocturnality, and pelagic specialization
-2. Eltontraits:
-3. SAVitraits:
+2. [EltonTraits](): This Included diet and foraging stratum as well as which species are nocturnal and pelagic specialist.
+3. [SAVitraits](): This Included temporally varying diet information and was used in the imputation proceedure. d
 # Generation length
-4. Bird:
+4. [Generation length]():
+# Clutch size
+5. [Amniote]():
 # Phylogenetic data
-5. Jetz 2012 phylo:
+6. [Phylogenies]:
 
 ### Spatial data
-1. Range maps from birdlife international: County-level data on proportion of open land, excluding water and urban land covers.
-
-## Data availability statement:
+1. Range maps](): from birdlife international.
 
 ## Code availability statement: 
 Code needed to run analyses (R scripts) is available at this GitHub repository: 
