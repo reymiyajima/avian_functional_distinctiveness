@@ -24,46 +24,43 @@
 ## R Code and Workflow
 
 1. Data preparation:
-   1. Taxonomic harmonization](): R code to standardize taxonomies among trait data
-   2. Seasonal presence absence matrices](): R code to create June-August and December-February presence absence matrices at 110x110 km spatial resolution.
-   3. Raster name standardization]():
-   4. Imputation](): R code to impute missing trait data.
-   5. Corrected Gowers distance](): R code to create global functional trait space.
+   1. [Taxonomic harmonization](code/01_taxonomy_standardization.R): R code to standardize taxonomies among trait data
+   2. [Seasonal presence absence matrices](code/02_presence_absence_matrices.R): R code to create June-August and December-February presence absence matrices at 110x110 km spatial resolution.
+   3. [Raster name standardization](code/03_raster_prep_final.R):
+   4. [Imputation](code/04_trait_data_impute.R): R code to impute missing trait data.
+   5. [Corrected Gowers distance](code/05_gowers_distance.R): R code to create global functional trait space.
 
 2. Functional distinctiveness analysis:
-   1. Functional distinctiveness](): R code to calculate species-level and assemblage-level functional distinctiveness.
-   2. Null models](): R code to run null model simulations.
-   3. Species' centroid](): R code to group species into migrants, non-tropical residents, and tropical residents.
+   1. [Functional distinctiveness](code/06_functional_distinctiveness_calculations.R): R code to calculate species-level and assemblage-level functional distinctiveness.
+   2. [Null models](code/07_null_models.R): R code to run null model simulations.
+   3. [Species' centroid](code/08_species_lat_script.R): R code to group species into migrants, non-tropical residents, and tropical residents.
       
 4. Statistical analysis:
-   1. Regression and ANOVA](): R code to regression and ANOVA analyses.
-   2. spatial autoregressive models](): R code for spatial autoregressive models.
-   3. Phylogeny](): R code to phylogenetic signal calculation and phylogeny plot.
-   4. Trait space](): R code to quality of functional space analysis.
+   1. [Regression and ANOVA](code/09_regression_analysis.R): R code to regression and ANOVA analyses.
+   2. [Spatial autoregressive models](code/10_sar_models.R): R code for spatial autoregressive models.
+   3. [Phylogeny](code/11_phylogeny.R): R code to phylogenetic signal calculation and phylogeny plot.
+   4. [Trait space](code/12_trait_space.R): R code to quality of functional space analysis.
   
 5. Figures:
-   1. [Maps](): R code for statical moments maps.
+   1. [Maps](code/13_maps.R): R code for statical moments maps.
    
 
 ## Links to open-source proprietary data.
 ### Taxonomic data
-1. [Clements 2023](): This is the year and authority used throughout the study,
+1. [Clements 2023](https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2023/): This is the year and authority used throughout the study,
 
-### Functional trait and phylogenetic data
-# Morphology
-1. [AVONET](). This Included morphological information such as: 
-# Diet and foraging, nocturnality, and pelagic specialization
-2. [EltonTraits](): This Included diet and foraging stratum as well as which species are nocturnal and pelagic specialist.
-3. [SAVitraits](): This Included temporally varying diet information and was used in the imputation proceedure. d
-# Generation length
-4. [Generation length]():
-# Clutch size
-5. [Amniote]():
-# Phylogenetic data
-6. [Phylogenies]:
+## Functional trait and phylogenetic data
+### Morphology
+1. [AVONET](https://figshare.com/s/b990722d72a26b5bfead). This Included 11 continuous morphological traits
+### Diet and foraging
+2. [EltonTraits](https://doi.org/10.6084/m9.figshare.c.3306933): This Included proportional diet and foraging stratum traits as well as binary traits about which species are nocturnal and pelagic specialist.
+3. [SAVitraits](https://zenodo.org/records/8006811): This Included temporally varying proportional diet information and was used in the imputation procedure.
+### Generation length
+4. [Generation length](https://conbio.onlinelibrary.wiley.com/doi/abs/10.1111/cobi.13486): This was a single continuous trait defined as the "average age of parents in a breeding population." Generation lengths were modeled values of age at first breeding, maximum longevity, and annual adult survival. See link for details.
+### Clutch size
+5. [Amniote](https://doi.org/10.6084/m9.figshare.c.3308127): This was a single continuous trait defined as the number of eggs per clutch.
+### Phylogenetic data
+6. [Phylogenies](https://birdtree.org/): A global phylogeny with evolutionary relationships for birds of the world. This was used in the imputation procedure.
 
 ### Spatial data
-1. Range maps](): from birdlife international.
-
-## Code availability statement: 
-Code needed to run analyses (R scripts) is available at this GitHub repository: 
+1. [Range maps](https://datazone.birdlife.org/dataset-information): From birdlife international. We retained the following range polygon attributes: resident (species known or thought very likely to be resident throughout the year), breeding (species known or thought very likely to occur regularly during the breeding season), and non-breeding (species known or thought very likely to occur regularly during the non-breeding season).
