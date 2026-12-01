@@ -47,9 +47,9 @@
 2. [EltonTraits](https://doi.org/10.6084/m9.figshare.c.3306933): This Included proportional diet and foraging stratum traits as well as binary traits about which species are nocturnal and pelagic specialist.
 3. [SAVitraits](https://zenodo.org/records/8006811): This Included temporally varying proportional diet information and was used in the imputation procedure.
 ### Generation length
-4. [Generation length](https://conbio.onlinelibrary.wiley.com/doi/abs/10.1111/cobi.13486): This was a single continuous trait defined as the "average age of parents in a breeding population." Generation lengths were modeled values of age at first breeding, maximum longevity, and annual adult survival. See link for details.
+4. [Generation length](https://conbio.onlinelibrary.wiley.com/doi/abs/10.1111/cobi.13486): This is a single continuous trait defined as the "average age of parents in a breeding population." Generation lengths were modeled values of age at first breeding, maximum longevity, and annual adult survival. See link for details.
 ### Clutch size
-5. [Amniote](https://doi.org/10.6084/m9.figshare.c.3308127): This was a single continuous trait defined as the number of eggs per clutch.
+5. [Amniote](https://doi.org/10.6084/m9.figshare.c.3308127): This is a single continuous trait defined as the number of eggs per clutch.
 ### Phylogenetic data
 6. [Phylogenies](https://birdtree.org/): A global phylogeny with evolutionary relationships for birds of the world. This was used in the imputation procedure.
 
