@@ -6,7 +6,7 @@
 
 ### Data DOI: https://doi.org/10.6084/m9.figshare.31839307
 
-### Please contact the first author for questions about the code or data: Reymond Miyajima (Rey.Miyajima@gmail.com)
+### Please contact the first author at (Rey.Miyajima@gmail.com) for questions about the code or data.
 
 -------------------------------------------------------------------------------
 
