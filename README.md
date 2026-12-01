@@ -16,7 +16,7 @@
 
 ## Repository Directory
 
-1. [code]: Contains all code files used for the project.
+1. [code](code): Contains all code files used for the project.
 2. [data]: Contains publicly available data files use for the project.
 
 -------------------------------------------------------------------------------
