@@ -49,7 +49,7 @@
 ### Taxonomic data
 1. [Clements 2023](https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2023/): This is the year and authority used throughout the study,
 
-## Functional trait and phylogenetic data
+### Functional trait and phylogenetic data
 ### Morphology
 1. [AVONET](https://figshare.com/s/b990722d72a26b5bfead). This Included 11 continuous morphological traits
 ### Diet and foraging
