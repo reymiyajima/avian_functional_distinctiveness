@@ -6,7 +6,7 @@
 
 ### Data DOI: https://doi.org/10.6084/m9.figshare.31839307
 
-### Please contact XYZ for questions about the code or data.
+### Please contact (Rey.Miyajima@gmail.com) for questions about the code or data.
 
 -------------------------------------------------------------------------------
 
